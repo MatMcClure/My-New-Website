@@ -18,7 +18,7 @@ const Home = () => {
       <header className="nav-header">
         <div className="nav-left">
           <button className="nav-button" onClick={() => setActiveProject(null)}>Home</button>
-          <a href="https://drive.google.com/file/d/17oIeIIBpgYgajfDdtJxUfYuXh-p38_rf/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <a href="https://drive.google.com/file/d/1E5SOJeHZiJAKodogoCEUg1NJ5T0u-rlZ/view?usp=sharing" target="_blank" rel="noopener noreferrer">
           <button className="nav-button">Resume</button>
           </a>
           <a href="
