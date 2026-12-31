@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c4c2be3e.css",
+    "main.js": "/static/js/main.26411a46.js",
+    "static/js/453.2291aba8.chunk.js": "/static/js/453.2291aba8.chunk.js",
+    "static/media/sparking-zero-image.png": "/static/media/sparking-zero-image.8fc6837255227ff11f4c.png",
+    "static/media/fitness_image.png": "/static/media/fitness_image.6db0bfb0eee55e7e582d.png",
+    "static/media/foodmood_image.png": "/static/media/foodmood_image.2341c73fccaaaff64259.png",
+    "static/media/csueimg3.jpg": "/static/media/csueimg3.ceb0eb2e83dd8a28afb2.jpg",
+    "static/media/csueimg2.jpg": "/static/media/csueimg2.da422e11cd5617f13adb.jpg",
+    "static/media/csueimg.jpg": "/static/media/csueimg.2620b5723473ca975f58.jpg",
+    "static/media/linkedin_img.png": "/static/media/linkedin_img.16b0987f2e4e7e9b045d.png",
+    "static/media/github_img.png": "/static/media/github_img.23fa242f4f1bf4058a45.png",
+    "index.html": "/index.html",
+    "main.c4c2be3e.css.map": "/static/css/main.c4c2be3e.css.map",
+    "main.26411a46.js.map": "/static/js/main.26411a46.js.map",
+    "453.2291aba8.chunk.js.map": "/static/js/453.2291aba8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4c2be3e.css",
+    "static/js/main.26411a46.js"
+  ]
+}
